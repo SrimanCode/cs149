@@ -1,0 +1,16 @@
+ 1135  killall zsh
+ 1136  clear
+ 1137  rm ~/.bash_history
+ 1138  pwd
+ 1139  cd ~
+ 1140  cd Desktop
+ 1141  ls -latr ; mkdir cs149
+ 1142  cd cs149
+ 1143  ls
+ 1144  git init
+ 1145  git remote add origin https://github.com/SrimanCode/cs149.git
+ 1146  mkdir WS_bonus
+ 1147  cd WS_bonus
+ 1148  git add .
+ 1149  wget -O out.pdf https://tinyurl.com/yy94jltt
+ 1150  ls -latr
